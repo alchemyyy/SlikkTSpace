@@ -1,13 +1,16 @@
-# MikkTSpace
-A common standard for tangent space used in baking tools to produce normal maps.
+# SlikkTSpace
 
-This fork merges the undefined-behaviour and `GenerateSharedVerticesIndexListSlow` fixes on top of [mmikk/MikkTSpace](https://github.com/mmikk/MikkTSpace).
+A continuation fork of **MikkTSpace**, A common standard for tangent space used in baking tools to produce normal maps.
 
-The text below is the content of [mikktspace.com](http://www.mikktspace.com/) (served from [metalliandy.com](http://www.metalliandy.com/mikktspace/tangent_space_normal_maps.html)), preserved here.
+This fork fixes the outstanding QuickSort undefined behavior, and merges all open upstream PR's from [mmikk/MikkTSpace](https://github.com/mmikk/MikkTSpace/pulls).
 
----
+If anyone has further improvements or bugfixes, I will happily merge in PR's to this fork.
+
 
 ## Tangent Space Normal Maps
+<sub>The following text is the preserved and reformatted contents of [mikktspace.com](http://www.mikktspace.com/).</sub>
+
+---
 
 - [Implementation Dependent](#implementation-dependent)
 - [Order-Dependencies](#order-dependencies)
